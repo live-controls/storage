@@ -21,9 +21,9 @@
         }
     },
     "require-dev": {
-        "orchestra/testbench": "^9"
+        "orchestra/testbench": "^9|^10"
     },
     "require": {
-        "live-controls/utils": "^1.0"
+        "live-controls/utils": "^1.0|^2.0"
     }
 }
